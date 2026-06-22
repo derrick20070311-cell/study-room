@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自习室</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景层 -->
+  <div class="bg-layer" id="bg-layer"></div>
+
+  <!-- 特效层 (雨滴、萤火虫、落叶等) -->
+  <div class="fx-layer" id="fx-layer"></div>
+
+  <!-- 场景选择页 -->
+  <div id="scene-select">
+    <h1>今天在哪自习？</h1>
+    <div class="scene-cards" id="scene-cards"></div>
+  </div>
+
+  <!-- 自习室 -->
+  <div id="study-room" class="hidden">
+    <div class="top-bar">
+      <button id="back-btn" title="返回">←</button>
+      <span id="scene-title"></span>
+      <button id="music-btn" title="音乐">♪</button>
+    </div>
+
+    <div class="timer-zone">
+      <div class="timer-mode-toggle">
+        <span id="mode-pomo" class="active">番茄钟</span>
+        <span class="sep">/</span>
+        <span id="mode-sw">正计时</span>
+      </div>
+      <div class="timer-display" id="timer-display">25:00</div>
+      <div class="timer-label" id="timer-label">专注</div>
+      <button id="btn-play" class="play-btn">▶</button>
+    </div>
+
+    <!-- 氛围切换浮层 -->
+    <div class="ambience-fab" id="ambience-fab">+</div>
+
+    <div class="ambience-overlay hidden" id="ambience-overlay">
+      <div class="ambience-panel">
+        <h2>切换氛围</h2>
+        <div class="ambience-grid" id="ambience-grid"></div>
+        <button id="ambience-close" class="close-btn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
